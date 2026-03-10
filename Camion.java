@@ -8,4 +8,13 @@ public class Camion extends Vehiculo{
       this.capacidadCarga=capacidadCarga;
       this.numeroEjes=numeroEjes;
     }
+
+    public void cargarMercancia(){
+        System.out.println("El camion "+this.marca+" esta cargando mercancia");
+
+    }
+    
+    public void mostrarCapacidad(){
+        System.out.println("La capacidad de carga es: "+this.capacidadCarga);
+    }
 }
