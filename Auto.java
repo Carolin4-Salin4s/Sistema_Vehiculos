@@ -3,14 +3,14 @@ public class Auto extends Vehiculo{
     protected String tipoCombustible;
 
     public Auto(String marca, String modelo, int anio, double precio, int numeroPuertas, String tipoCombustible){
-       super(marca,modelo.anio,precio);
+       super(marca, modelo, anio, precio);
 
        this.numeroPuertas=numeroPuertas;
        this.tipoCombustible= tipoCombustible;
     }
 
     public void tocarClaxon(){
-        System.out.println("El auto "+this.marca+" toca el claxon");
+        System.out.println("El auto "+getMarca()+" toca el claxon");
 
     }
 

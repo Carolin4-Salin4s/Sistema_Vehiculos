@@ -10,7 +10,7 @@ public class Camion extends Vehiculo{
     }
 
     public void cargarMercancia(){
-        System.out.println("El camion "+this.marca+" esta cargando mercancia");
+        System.out.println("El camion "+getMarca()+" esta cargando mercancia");
 
     }
     

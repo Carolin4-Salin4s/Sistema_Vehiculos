@@ -4,9 +4,17 @@ public class Vehiculo{
     private int anio;
     private double precio;
 
-    static int totalVehiculos = 0;
+    static int totalVehiculos;
 
     public Vehiculo(){
+        totalVehiculos++;
+    }
+
+    public Vehiculo(String marca,String modelo, int anio, double precio){
+        this.marca=marca;
+        this.modelo= modelo;
+        this.anio= anio;
+        this.precio=precio;
         totalVehiculos++;
     }
 
@@ -43,7 +51,7 @@ public class Vehiculo{
    }
 
     public void mostrarInfo(){
-        System.out.println("Datos del vehiculo");
+        System.out.println("----------DATOS DEL VEHICULO---------");
         System.out.println("Marca: "+this.marca);
         System.out.println("Modelo: "+this.modelo);
         System.out.println("Fecha: "+this.anio);
